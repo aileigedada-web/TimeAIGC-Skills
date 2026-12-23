@@ -1,0 +1,4 @@
+interface:
+  display_name: "TimeAIGC_角色&场景资产拆解"
+  short_description: "生成角色与场景双语提示词，可选先确认平面图布局尺寸，再制作真实尺度三维场景及四视图"
+  default_prompt: "使用 $timeaigc-character-scene-asset-breakdown 拆解我的剧本，交付角色基础近景、必要头部变体编辑、独立全身与换装及场景双语提示词，保存Markdown和项目索引；完成后提供可选三维场景扩展，先展示并确认平面图布局尺寸，再按真实尺度建模并展示预览及四视图，不自动启动扩展。"

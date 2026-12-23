@@ -1,0 +1,4 @@
+interface:
+  display_name: "TimeAIGC影视创作总控"
+  short_description: "按已有素材选择十个影视专项流程，衔接剧本、资产、分镜、三维预演和导演台调镜"
+  default_prompt: "使用 $timeaigc-director 读取当前项目，按需调用十个专项 Skill，继续完成我指定的影视任务。"
